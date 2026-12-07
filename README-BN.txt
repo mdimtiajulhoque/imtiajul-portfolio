@@ -7,21 +7,25 @@ PERSONAL PORTFOLIO — IMTIAJUL HOQUE
 3. index.html ফাইলে ডাবল-ক্লিক করুন।
 4. ওয়েবসাইটটি Chrome ব্রাউজারে খুলবে।
 
-VS Code দিয়ে সম্পাদনা:
-1. VS Code খুলুন।
-2. File > Open Folder থেকে personal_portfolio ফোল্ডারটি নির্বাচন করুন।
-3. index.html, style.css এবং script.js সম্পাদনা করুন।
+Admin Panel:
+1. একই ফোল্ডারের admin.html ফাইলে ডাবল-ক্লিক করুন।
+2. Headline, পরিচিতি, ইমেইল এবং Facebook/Instagram/YouTube লিংক সম্পাদনা করুন।
+3. Save changes চাপুন।
+4. একই ব্রাউজারে index.html রিফ্রেশ করে পরিবর্তন দেখুন।
 
-প্রকাশের আগে অবশ্যই পরিবর্তন করবেন:
-- index.html ফাইলে your-email@example.com এর জায়গায় আপনার প্রকাশযোগ্য যোগাযোগের ইমেইল দিন।
-- Profile Photo হিসেবে profile-photo.webp যুক্ত করা হয়েছে। ছবি পরিবর্তন করতে একই নামের নতুন ছবি দিয়ে ফাইলটি replace করুন।
-- প্রকল্পগুলোর বিবরণ, ছবি ও লাইভ লিংক যাচাই করে যোগ করুন।
-- প্রকাশের আগে ব্যক্তিগত ঠিকানা, ফোন নম্বর বা সংবেদনশীল তথ্য যোগ করবেন না।
+Profile Photo:
+- profile-photo.webp ফাইলটি ওয়েবসাইটে যুক্ত আছে।
+- ছবি বদলাতে একই নামের নতুন ছবি দিয়ে ফাইলটি replace করুন।
 
-ফাইলসমূহ:
-index.html      মূল ওয়েবসাইট
-style.css       ডিজাইন ও responsive layout
-script.js       মোবাইল মেনু ও ছোট interaction
-README-BN.txt   বাংলা নির্দেশিকা
+গুরুত্বপূর্ণ সীমাবদ্ধতা:
+- এই প্রাথমিক Admin Panel পরিবর্তন শুধু একই ব্রাউজারের Local Storage-এ রাখে।
+- এটি নিরাপদ বা shared online CMS নয়; অন্য ডিভাইস/ভিজিটরের কাছে পরিবর্তন নিজে থেকে যাবে না।
+- সবার জন্য অনলাইনে পরিবর্তন প্রকাশ করতে backend/database ও admin login তৈরি করতে হবে।
 
-নোট: Google Fonts লোড করার জন্য ইন্টারনেট প্রয়োজন। অন্যথায় fallback font ব্যবহার হবে।
+প্রকাশের আগে:
+- your-email@example.com এর জায়গায় নিজের প্রকাশযোগ্য ইমেইল দিন।
+- Facebook/Instagram/YouTube লিংক যাচাই করুন।
+- প্রকল্পগুলোর বিবরণ, ছবি ও live link হালনাগাদ করুন।
+- ব্যক্তিগত ঠিকানা বা সংবেদনশীল তথ্য প্রকাশ করবেন না।
+
+নোট: Google Fonts লোড করার জন্য ইন্টারনেট প্রয়োজন।
